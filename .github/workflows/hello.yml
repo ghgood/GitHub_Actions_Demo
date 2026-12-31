@@ -1,0 +1,26 @@
+name: My First GitHub Action
+
+# 设置触发条件
+on:
+  workflow_dispatch:
+
+# 定义需要执行的任务
+jobs:
+  run-python:
+    # 使用 GitHub 提供的 Ubuntu 云端电脑
+    runs-on: ubuntu-latest
+
+    steps:
+      # 第一步：下载项目代码
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      # 第二步：配置 Python 环境
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      # 第三步：运行 Python 程序
+      - name: Run Python script
+        run: python hello.py
