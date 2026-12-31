@@ -4,7 +4,7 @@ name: My First GitHub Action
 on:
   workflow_dispatch:
   schedule:
-    - cron: '*/10 * * * *'
+    - cron: '3,13,23,33,43,53 * * * *'
 
 # 定义需要执行的任务
 jobs:
