@@ -3,6 +3,8 @@ name: My First GitHub Action
 # 设置触发条件
 on:
   workflow_dispatch:
+  schedule:
+    - cron: '*/10 * * * *'
 
 # 定义需要执行的任务
 jobs:
