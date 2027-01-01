@@ -3,6 +3,9 @@ name: My First GitHub Action
 # 设置触发条件
 on:
   workflow_dispatch:
+  push:
+    branches:
+      - main
   schedule:
     - cron: '3,13,23,33,43,53 * * * *'
 
